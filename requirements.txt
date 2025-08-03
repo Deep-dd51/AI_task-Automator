@@ -1,0 +1,6 @@
+openai
+gradio
+python-pptx
+beautifulsoup4
+requests
+python-dotenv
